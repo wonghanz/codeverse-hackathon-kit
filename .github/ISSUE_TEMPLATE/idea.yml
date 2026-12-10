@@ -1,0 +1,56 @@
+name: 💡 Idea Submission (phone-friendly)
+description: No laptop? Submit your team's hackathon project here. Mochi Bot checks it.
+title: "[Idea] "
+labels: ["idea"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Fill in what you can. Bot Mochi in the CodeVerse app can prefill this form for you.
+  - type: input
+    id: team
+    attributes:
+      label: Team name
+      placeholder: Durian Debuggers
+    validations:
+      required: true
+  - type: textarea
+    id: members
+    attributes:
+      label: Team members and roles
+      placeholder: |
+        - Aina (Hacker)
+        - Wei Jie (Hustler)
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem statement (five blanks)
+      description: WHO faces the problem of WHAT at WHERE during WHEN because BECAUSE.
+    validations:
+      required: true
+  - type: textarea
+    id: hmw
+    attributes:
+      label: How might we...?
+  - type: textarea
+    id: features
+    attributes:
+      label: 3 MVP features
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Live link
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: impact
+    attributes:
+      label: Impact (one number)
+      placeholder: Saves each student 15 minutes a week
