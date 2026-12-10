@@ -30,7 +30,7 @@ How might we ...?
 One number that shows who is better off.
 
 ## Tools and AI we used
-Gemini Canvas, UMochi Squad agents, ...
+Google AI Studio or Gemini Canvas + Google Sites, UMochi Squad agents, ...
 
 ## Where we found the problem
 Idea Radar headline or our own observation.

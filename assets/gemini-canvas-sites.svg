@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" font-family="Segoe UI, Roboto, Arial, sans-serif">
+  <title>Track B flow: 1 Gemini with Canvas on, 2 Canvas preview and Export, 3 Google Sites Publish</title>
+  <rect width="960" height="420" rx="28" fill="#FFF3F8"/>
+  <!-- panel 1 -->
+  <rect x="30" y="40" width="270" height="340" rx="20" fill="#fff" stroke="#E2D6FF" stroke-width="3"/>
+  <text x="54" y="78" font-size="18" font-weight="800" fill="#2A1150">✨ Gemini</text>
+  <rect x="54" y="98" width="222" height="70" rx="14" fill="#F4F0FF"/><rect x="68" y="114" width="180" height="9" rx="4" fill="#C9BFE6"/><rect x="68" y="132" width="150" height="9" rx="4" fill="#C9BFE6"/><rect x="68" y="150" width="110" height="9" rx="4" fill="#C9BFE6"/>
+  <rect x="54" y="286" width="222" height="70" rx="18" fill="#F4F0FF" stroke="#8E6BFF" stroke-width="3"/>
+  <text x="70" y="314" font-size="13" fill="#4B2E7A">Paste your prompt…</text>
+  <rect x="70" y="326" width="90" height="22" rx="11" fill="#8E6BFF"/><text x="84" y="341" font-size="12" font-weight="700" fill="#fff">🖊 Canvas</text>
+  <!-- arrow -->
+  <path d="M312 210 h40" stroke="#FF6FA5" stroke-width="8" stroke-linecap="round"/><path d="M346 196 l18 14 -18 14" fill="none" stroke="#FF6FA5" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- panel 2 -->
+  <rect x="376" y="40" width="270" height="340" rx="20" fill="#1E1B2E"/>
+  <text x="398" y="78" font-size="16" font-weight="800" fill="#EDE6FF">Canvas</text>
+  <rect x="540" y="60" width="86" height="28" rx="14" fill="#49E3B0"/><text x="556" y="79" font-size="13" font-weight="800" fill="#1E1B2E">Export ↗</text>
+  <rect x="398" y="100" width="226" height="22" rx="8" fill="#332E4A"/><text x="410" y="116" font-size="12" fill="#B9B2D9">Code  |  Preview</text>
+  <rect x="398" y="134" width="226" height="224" rx="14" fill="#FFF3F8"/>
+  <rect x="414" y="150" width="194" height="40" rx="12" fill="#FF6FA5"/><text x="428" y="176" font-size="14" font-weight="700" fill="#fff">SPM Flashcards</text>
+  <rect x="414" y="204" width="194" height="90" rx="14" fill="#fff"/><text x="430" y="254" font-size="13" fill="#2A1150">What is inertia?</text>
+  <rect x="414" y="306" width="90" height="34" rx="17" fill="#8E6BFF"/><text x="434" y="328" font-size="13" font-weight="700" fill="#fff">Flip</text>
+  <path d="M658 210 h40" stroke="#FF6FA5" stroke-width="8" stroke-linecap="round"/><path d="M692 196 l18 14 -18 14" fill="none" stroke="#FF6FA5" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- panel 3 -->
+  <rect x="722" y="40" width="210" height="340" rx="20" fill="#fff" stroke="#C9F1FF" stroke-width="3"/>
+  <text x="742" y="78" font-size="16" font-weight="800" fill="#2A1150">🌐 Google Sites</text>
+  <rect x="826" y="94" width="88" height="28" rx="14" fill="#4CC3FF"/><text x="842" y="113" font-size="13" font-weight="800" fill="#1E1B2E">Publish</text>
+  <rect x="742" y="134" width="172" height="40" rx="10" fill="#E2D6FF"/><text x="754" y="159" font-size="13" font-weight="700" fill="#2A1150">Team Mochi</text>
+  <rect x="742" y="186" width="172" height="130" rx="12" fill="#FFF3F8" stroke="#FF6FA5" stroke-dasharray="6 5" stroke-width="2"/><text x="762" y="256" font-size="12" fill="#4B2E7A">your app lives here</text>
+  <text x="742" y="346" font-size="11" fill="#4B2E7A">sites.google.com/view/…</text>
+  <g font-size="16" font-weight="800" fill="#fff" text-anchor="middle">
+    <circle cx="54" cy="286" r="17" fill="#8E6BFF" stroke="#fff" stroke-width="3"/><text x="54" y="292">1</text>
+    <circle cx="626" cy="60" r="17" fill="#49E3B0" stroke="#fff" stroke-width="3"/><text x="626" y="66">2</text>
+    <circle cx="914" cy="94" r="17" fill="#4CC3FF" stroke="#fff" stroke-width="3"/><text x="914" y="100">3</text>
+  </g>
+</svg>

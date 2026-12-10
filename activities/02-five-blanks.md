@@ -13,7 +13,7 @@
 | BECAUSE | they are lazy | tasks are posted in different places by different teachers |
 
 1. Fill in your five blanks.
-2. Ask Coach Mochi (in the app, or your Gem) to check them. Fix the blanks until you get **3 stars**.
+2. Ask Coach Mochi (in the app, or your own skill) to check them. Fix the blanks until you get **3 stars**.
 3. Flip it into a question: **"How might we…?"**
 
 **Watch out for solutions sneaking in.** If your WHAT says "app", rewrite it as the pain.

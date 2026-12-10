@@ -21,7 +21,7 @@ function checkReadme(md, branch) {
   const checks = [
     { ok: !!title && !/^team name$/i.test(title.trim()), msg: 'Team name in the title' },
     { ok: !missing.length, msg: 'Problem statement has all 5 blanks', fix: missing.length ? 'Fill in: ' + missing.join(', ') : '' },
-    { ok: /^https?:\/\/[^\s/]+\.[^\s]+/.test(link), msg: 'Live link starts with https://', fix: 'Paste your Gemini Canvas share link after **Live link:**' },
+    { ok: /^https?:\/\/[^\s/]+\.[^\s]+/.test(link), msg: 'Live link starts with https://', fix: 'Paste your AI Studio, Google Sites or Canvas link after **Live link:**' },
     { ok: feats.length >= 3, msg: '3 MVP features listed', fix: 'You have ' + feats.length + '. List exactly 3.' },
     { ok: feats.length <= 3, msg: 'No more than 3 features (MVP!)', fix: 'Move extra features into "next steps" for your pitch.' },
     { ok: /\d/.test(impact), msg: 'One number for impact', soft: true, fix: 'Judges trust numbers: minutes saved, people helped, % less waste.' }

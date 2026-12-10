@@ -12,7 +12,9 @@ This repo is a **teaching kit** for secondary and matriculation students at a ha
 ## The kit
 
 - `activities/`: six step-by-step activities. If a student is lost, ask which activity they are on.
-- `coach/`: instructions for the UMochi Squad agents. Follow the rules in `coach/coach-mochi.md` when helping with problem statements and `coach/pitch-mochi.md` for pitches.
+- `skills/`: the UMochi Squad agents as `SKILL.md` skills. Follow `skills/coach-mochi/SKILL.md` when helping with problem statements, `skills/builder-mochi/SKILL.md` for build prompts and `skills/pitch-mochi/SKILL.md` for pitches.
+- `tracks/`: the two build tutorials (A: Google AI Studio, B: Gemini Canvas + Google Sites).
+- `github-academy/`: GitHub levels 0 to 7. If a student asks how to do something in Git or GitHub, point them to the matching level and walk them through it.
 - `submissions/_TEMPLATE/README.md`: the submission format. Mochi Bot (`.github/workflows/mochi-bot.yml`) checks it.
 
 ## Submission rules you can explain

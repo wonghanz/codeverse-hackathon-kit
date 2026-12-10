@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" font-family="Segoe UI, Roboto, Arial, sans-serif">
+  <title>GitHub Academy level map from Level 0 Account to Level 7 Master</title>
+  <rect width="960" height="300" rx="28" fill="#1B1150"/>
+  <path d="M70 200 C170 110 230 110 310 170 S470 250 560 170 S760 90 890 130" fill="none" stroke="#5EF0DE" stroke-width="6" stroke-dasharray="4 14" stroke-linecap="round"/>
+  <g font-weight="800" text-anchor="middle">
+    <g transform="translate(70,200)"><circle r="34" fill="#FF6FA5"/><text y="-2" font-size="13" fill="#fff">LV 0</text><text y="14" font-size="16">🪪</text><text y="58" font-size="13" fill="#EDE6FF">Account</text></g>
+    <g transform="translate(185,135)"><circle r="34" fill="#FFC247"/><text y="-2" font-size="13" fill="#2A1150">LV 1</text><text y="14" font-size="16">💾</text><text y="58" font-size="13" fill="#EDE6FF">Commit</text></g>
+    <g transform="translate(300,165)"><circle r="34" fill="#49E3B0"/><text y="-2" font-size="13" fill="#2A1150">LV 2</text><text y="14" font-size="16">🌿</text><text y="58" font-size="13" fill="#EDE6FF">Branch + PR</text></g>
+    <g transform="translate(420,225)"><circle r="34" fill="#4CC3FF"/><text y="-2" font-size="13" fill="#2A1150">LV 3</text><text y="14" font-size="16">📋</text><text y="58" font-size="13" fill="#EDE6FF">Issues + Projects</text></g>
+    <g transform="translate(545,180)"><circle r="34" fill="#8E6BFF"/><text y="-2" font-size="13" fill="#fff">LV 4</text><text y="14" font-size="16">🌐</text><text y="58" font-size="13" fill="#EDE6FF">Pages</text></g>
+    <g transform="translate(665,120)"><circle r="34" fill="#FF6FA5"/><text y="-2" font-size="13" fill="#fff">LV 5</text><text y="14" font-size="16">☁️</text><text y="58" font-size="13" fill="#EDE6FF">Codespaces</text></g>
+    <g transform="translate(780,105)"><circle r="34" fill="#FFC247"/><text y="-2" font-size="13" fill="#2A1150">LV 6</text><text y="14" font-size="16">⚙️</text><text y="58" font-size="13" fill="#EDE6FF">Actions</text></g>
+    <g transform="translate(890,130)"><circle r="38" fill="#5EF0DE"/><text y="-2" font-size="13" fill="#1B1150">LV 7</text><text y="14" font-size="16">👑</text><text y="62" font-size="13" fill="#EDE6FF">Master</text></g>
+  </g>
+  <text x="40" y="50" font-size="22" font-weight="800" fill="#fff">GitHub Academy</text>
+  <text x="40" y="76" font-size="14" fill="#CFC4F5">Every level is practised in this repo. Earn a badge in your profile README.</text>
+</svg>

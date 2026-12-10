@@ -12,4 +12,4 @@ Inventors don't invent problems. They notice them.
 3. Add 1 problem from your own life: something that annoyed you this week.
 4. Vote as a team. Keep the one you could test with a real person **this week**.
 
-> 💡 Stuck? Paste a headline into your Scout Mochi Gem ([`coach/scout-mochi.md`](../coach/scout-mochi.md)).
+> 💡 Stuck? Paste a headline into your Scout Mochi skill ([`skills/scout-mochi`](../skills/scout-mochi/SKILL.md)).
