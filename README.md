@@ -2,6 +2,8 @@
 
 **Your mission:** find a real problem, build a working prototype with free tools, and ship it to GitHub in two hours. Then do it again at the real hackathon.
 
+🎮 **Play the CodeVerse app:** [sites.google.com/view/codeverse-workshop/codeverse](https://sites.google.com/view/codeverse-workshop/codeverse) (Island Quest + the UMochi Squad agents, on your phone)
+
 This repo is your training ground. You will:
 
 1. **Learn by doing.** Six short activities in [`activities/`](activities) take you from "no idea" to a 60-second pitch.
